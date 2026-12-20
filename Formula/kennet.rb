@@ -5,23 +5,23 @@ class Kennet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.76/kennet_0.1.76_darwin-arm64.tar.gz"
-      sha256 "ade296392f854d6505bbcac82e3283905a400536c0d60f7165095d3a2dc3c102"
+      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.77/kennet_0.1.77_darwin-arm64.tar.gz"
+      sha256 "4ebb14cc45e26908ea5c15a9438c35d917240621d438e0bfbdb520768ae0e428"
     end
     on_intel do
-      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.76/kennet_0.1.76_darwin-x86_64.tar.gz"
-      sha256 "b4b0dc9d052e1c024243348518ef67683461b052a6813ebec85d34826fcf1505"
+      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.77/kennet_0.1.77_darwin-x86_64.tar.gz"
+      sha256 "4f6a0de5e22004e90f0cb899bcf100a065cc689c4235e6e983bdc5f56c599d0e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.76/kennet_0.1.76_linux-arm64.tar.gz"
-      sha256 "009eb5f638735a2c2d55a10dd84f49af5368bfd12aea2ff6425651f1bc4bbe24"
+      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.77/kennet_0.1.77_linux-arm64.tar.gz"
+      sha256 "89c8d5a917adc1163d5bd1cbcdba8e5aabbf1bb15b9a122a89005daccef4d370"
     end
     on_intel do
-      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.76/kennet_0.1.76_linux-x86_64.tar.gz"
-      sha256 "df6bec39590879a3b2ab20779d69dd214ab2c63c45ab49743d1c4fe7f0925de4"
+      url "https://github.com/metaphi-labs/kennet-cli/releases/download/v0.1.77/kennet_0.1.77_linux-x86_64.tar.gz"
+      sha256 "75d1629cc5d777382dbdb2bddb84afc5e614dfea957d60d00919f4152219e7cd"
     end
   end
 
